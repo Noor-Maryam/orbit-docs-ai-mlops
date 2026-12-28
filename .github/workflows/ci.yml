@@ -9,6 +9,8 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+    env:
+      PYTHONPATH: ${{ github.workspace }}
 
     steps:
       - name: Checkout repository
@@ -25,4 +27,4 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run automated tests
-        run: pytest -v
+        run: python -m pytest -v
