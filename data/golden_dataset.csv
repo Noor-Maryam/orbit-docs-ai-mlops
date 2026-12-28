@@ -1,0 +1,21 @@
+question,expected_topic
+How do I reset my password?,password
+I forgot my password,password
+How can I change my password?,password
+I need help with my account login,password
+I cannot sign in to my account,password
+I have an account access problem,password
+My WiFi is not working,wifi
+How do I fix WiFi?,wifi
+My wireless connection is down,wifi
+I have an internet connection problem,wifi
+My printer is not working,printer
+How do I connect my printer?,printer
+My printing device has a problem,printer
+The printer is not printing,printer
+How can I stay secure online?,security
+I received a phishing email,security
+I got a suspicious email,security
+How do I protect my account?,security
+How do I install software?,software
+I need to install a new application,software

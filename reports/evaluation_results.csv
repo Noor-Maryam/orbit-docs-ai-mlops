@@ -1,0 +1,41 @@
+version,question,expected_topic,predicted_topic,correct,covered
+1.0.0,How do I reset my password?,password,password,True,True
+1.0.0,I forgot my password,password,password,True,True
+1.0.0,How can I change my password?,password,password,True,True
+1.0.0,I need help with my account login,password,unknown,False,False
+1.0.0,I cannot sign in to my account,password,unknown,False,False
+1.0.0,I have an account access problem,password,unknown,False,False
+1.0.0,My WiFi is not working,wifi,wifi,True,True
+1.0.0,How do I fix WiFi?,wifi,wifi,True,True
+1.0.0,My wireless connection is down,wifi,unknown,False,False
+1.0.0,I have an internet connection problem,wifi,unknown,False,False
+1.0.0,My printer is not working,printer,printer,True,True
+1.0.0,How do I connect my printer?,printer,printer,True,True
+1.0.0,My printing device has a problem,printer,unknown,False,False
+1.0.0,The printer is not printing,printer,printer,True,True
+1.0.0,How can I stay secure online?,security,unknown,False,False
+1.0.0,I received a phishing email,security,unknown,False,False
+1.0.0,I got a suspicious email,security,unknown,False,False
+1.0.0,How do I protect my account?,security,unknown,False,False
+1.0.0,How do I install software?,software,software,True,True
+1.0.0,I need to install a new application,software,unknown,False,False
+1.1.0,How do I reset my password?,password,password,True,True
+1.1.0,I forgot my password,password,password,True,True
+1.1.0,How can I change my password?,password,password,True,True
+1.1.0,I need help with my account login,password,password,True,True
+1.1.0,I cannot sign in to my account,password,password,True,True
+1.1.0,I have an account access problem,password,password,True,True
+1.1.0,My WiFi is not working,wifi,wifi,True,True
+1.1.0,How do I fix WiFi?,wifi,wifi,True,True
+1.1.0,My wireless connection is down,wifi,wifi,True,True
+1.1.0,I have an internet connection problem,wifi,wifi,True,True
+1.1.0,My printer is not working,printer,printer,True,True
+1.1.0,How do I connect my printer?,printer,printer,True,True
+1.1.0,My printing device has a problem,printer,printer,True,True
+1.1.0,The printer is not printing,printer,printer,True,True
+1.1.0,How can I stay secure online?,security,security,True,True
+1.1.0,I received a phishing email,security,security,True,True
+1.1.0,I got a suspicious email,security,security,True,True
+1.1.0,How do I protect my account?,security,security,True,True
+1.1.0,How do I install software?,software,software,True,True
+1.1.0,I need to install a new application,software,software,True,True

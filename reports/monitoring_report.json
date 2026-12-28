@@ -1,0 +1,13 @@
+{
+    "model_version": "1.1.0",
+    "total_requests": 30,
+    "error_count": 3,
+    "error_rate": 0.1,
+    "p95_latency_ms": 5.9,
+    "error_alert": true,
+    "latency_alert": false,
+    "drift_test_cases": 10,
+    "unknown_input_count": 10,
+    "input_drift_rate": 1.0,
+    "drift_alert": true
+}

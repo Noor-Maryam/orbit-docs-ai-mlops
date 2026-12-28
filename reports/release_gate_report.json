@@ -1,0 +1,18 @@
+{
+    "baseline": {
+        "release_approved": false,
+        "accuracy": 0.45,
+        "coverage": 0.45,
+        "minimum_accuracy": 0.9,
+        "minimum_coverage": 0.9,
+        "decision": "BLOCKED"
+    },
+    "candidate": {
+        "release_approved": true,
+        "accuracy": 1.0,
+        "coverage": 1.0,
+        "minimum_accuracy": 0.9,
+        "minimum_coverage": 0.9,
+        "decision": "APPROVED"
+    }
+}
