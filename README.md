@@ -25,7 +25,7 @@ monitoring, drift detection, automated testing, CI/CD and rollback.
 
 ## Installation
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Noor-Maryam/orbit-docs-ai-mlops.git
 cd orbit-docs-ai-mlops
 pip install -r requirements.txt
 ```
@@ -90,3 +90,15 @@ experiment script, evaluation reports, monitoring logs, tests and rollback evide
 ## Limitations
 The AI response logic uses a lightweight rule-based mock model.
 The project demonstrates MLOps workflows without paid model APIs or cloud infrastructure.
+
+
+## Evidence
+
+Evidence summaries generated from saved project reports and verified execution results are available in `reports/screenshots/`.
+
+- Evaluation results
+- Release gate results
+- Monitoring and drift results
+- Rollback and recovery results
+- Pytest results
+- MLflow experiment comparison
